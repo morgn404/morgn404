@@ -12,11 +12,11 @@
     <a href="https://github.com/morgn404?tab=followers">
       <img src="https://img.shields.io/github/followers/morgn404?label=FOLLOWERS&style=for-the-badge&color=0d1117&labelColor=161b22&logo=github" alt="GitHub Followers" />
     </a>
-    <a href="mailto:your-email@example.com">
-      <img src="https://img.shields.io/badge/CONTACT-EMAIL-58a6ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" alt="Email" />
+    <a href="mailto:karan@fluxnat.dev">
+      <img src="https://img.shields.io/badge/EMAIL-karan%40fluxnat.dev-58a6ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" alt="Email" />
     </a>
-    <a href="https://linkedin.com/in/your-handle">
-      <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161b22" alt="LinkedIn" />
+    <a href="https://k4ran909.dev">
+      <img src="https://img.shields.io/badge/PORTFOLIO-k4ran909.dev-2ea043?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22" alt="Portfolio" />
     </a>
   </p>
 </div>
@@ -29,6 +29,7 @@
 - 🚀 Currently working on **[WebSSH](https://github.com/morgn404/WebSSH)** & **[Tailscale](https://github.com/morgn404/Tailscale)**
 - 🌱 Exploring distributed systems, self-hosted infrastructure, and secure remote access
 - ⚡ Open to collaborations, internships/engineering roles, and interesting systems projects
+- 🌐 Portfolio: **[k4ran909.dev](https://k4ran909.dev)** · 📫 **[karan@fluxnat.dev](mailto:karan@fluxnat.dev)**
 
 ---
 
