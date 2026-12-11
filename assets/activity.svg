@@ -10,22 +10,22 @@
   <text x="24" y="34" fill="#111827" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Activity <tspan fill="#9ca3af" font-weight="400">/ 30 days</tspan></text>
   <g transform="translate(704, 16)">
     <rect x="0" y="0" width="92" height="22" rx="11" fill="#eff6ff" stroke="#dbeafe"/>
-    <text x="46" y="14.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600">PEAK 9/DAY</text>
+    <text x="46" y="14.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600">PEAK 10/DAY</text>
   </g>
 
   <line x1="48" y1="206.0" x2="794" y2="206.0" stroke="#f3f4f6"/>
   <text x="38" y="210.0" text-anchor="end" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10.5">0</text>
-  <line x1="48" y1="122.7" x2="794" y2="122.7" stroke="#f3f4f6"/>
-  <text x="38" y="126.7" text-anchor="end" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10.5">5</text>
+  <line x1="48" y1="131.0" x2="794" y2="131.0" stroke="#f3f4f6"/>
+  <text x="38" y="135.0" text-anchor="end" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10.5">5</text>
   <line x1="48" y1="56.0" x2="794" y2="56.0" stroke="#f3f4f6"/>
-  <text x="38" y="60.0" text-anchor="end" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10.5">9</text>
+  <text x="38" y="60.0" text-anchor="end" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10.5">10</text>
 
-  <path d="M 48.0,206.0 L 73.7,206.0 L 99.4,206.0 L 125.2,206.0 L 150.9,206.0 L 176.6,206.0 L 202.3,206.0 L 228.1,206.0 L 253.8,206.0 L 279.5,206.0 L 305.2,206.0 L 331.0,206.0 L 356.7,206.0 L 382.4,206.0 L 408.1,206.0 L 433.9,206.0 L 459.6,206.0 L 485.3,206.0 L 511.0,206.0 L 536.8,206.0 L 562.5,206.0 L 588.2,206.0 L 613.9,206.0 L 639.7,206.0 L 665.4,206.0 L 691.1,89.3 L 716.8,156.0 L 742.6,206.0 L 768.3,139.3 L 794.0,56.0 L 794.0,206 L 48.0,206 Z" fill="url(#actGrad)"/>
-  <path d="M 48.0,206.0 L 73.7,206.0 L 99.4,206.0 L 125.2,206.0 L 150.9,206.0 L 176.6,206.0 L 202.3,206.0 L 228.1,206.0 L 253.8,206.0 L 279.5,206.0 L 305.2,206.0 L 331.0,206.0 L 356.7,206.0 L 382.4,206.0 L 408.1,206.0 L 433.9,206.0 L 459.6,206.0 L 485.3,206.0 L 511.0,206.0 L 536.8,206.0 L 562.5,206.0 L 588.2,206.0 L 613.9,206.0 L 639.7,206.0 L 665.4,206.0 L 691.1,89.3 L 716.8,156.0 L 742.6,206.0 L 768.3,139.3 L 794.0,56.0" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 48.0,206.0 L 73.7,206.0 L 99.4,206.0 L 125.2,206.0 L 150.9,206.0 L 176.6,206.0 L 202.3,206.0 L 228.1,206.0 L 253.8,206.0 L 279.5,206.0 L 305.2,206.0 L 331.0,206.0 L 356.7,206.0 L 382.4,206.0 L 408.1,206.0 L 433.9,206.0 L 459.6,206.0 L 485.3,206.0 L 511.0,206.0 L 536.8,206.0 L 562.5,206.0 L 588.2,206.0 L 613.9,206.0 L 639.7,206.0 L 665.4,206.0 L 691.1,101.0 L 716.8,161.0 L 742.6,206.0 L 768.3,146.0 L 794.0,56.0 L 794.0,206 L 48.0,206 Z" fill="url(#actGrad)"/>
+  <path d="M 48.0,206.0 L 73.7,206.0 L 99.4,206.0 L 125.2,206.0 L 150.9,206.0 L 176.6,206.0 L 202.3,206.0 L 228.1,206.0 L 253.8,206.0 L 279.5,206.0 L 305.2,206.0 L 331.0,206.0 L 356.7,206.0 L 382.4,206.0 L 408.1,206.0 L 433.9,206.0 L 459.6,206.0 L 485.3,206.0 L 511.0,206.0 L 536.8,206.0 L 562.5,206.0 L 588.2,206.0 L 613.9,206.0 L 639.7,206.0 L 665.4,206.0 L 691.1,101.0 L 716.8,161.0 L 742.6,206.0 L 768.3,146.0 L 794.0,56.0" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 
-  <circle cx="691.1" cy="89.3" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-  <circle cx="716.8" cy="156.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-  <circle cx="768.3" cy="139.3" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <circle cx="691.1" cy="101.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <circle cx="716.8" cy="161.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <circle cx="768.3" cy="146.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
   <circle cx="794.0" cy="56.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
 
   <text x="48.0" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Nov 12</text>
