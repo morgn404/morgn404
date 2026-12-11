@@ -20,17 +20,17 @@
   <line x1="48" y1="56.0" x2="794" y2="56.0" stroke="#f3f4f6"/>
   <text x="38" y="60.0" text-anchor="end" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10.5">12</text>
 
-  <path d="M 48.0,206.0 L 73.7,206.0 L 99.4,206.0 L 125.2,206.0 L 150.9,206.0 L 176.6,206.0 L 202.3,206.0 L 228.1,206.0 L 253.8,206.0 L 279.5,206.0 L 305.2,206.0 L 331.0,206.0 L 356.7,206.0 L 382.4,206.0 L 408.1,206.0 L 433.9,206.0 L 459.6,206.0 L 485.3,206.0 L 511.0,206.0 L 536.8,206.0 L 562.5,206.0 L 588.2,206.0 L 613.9,206.0 L 639.7,206.0 L 665.4,206.0 L 691.1,118.5 L 716.8,168.5 L 742.6,206.0 L 768.3,156.0 L 794.0,56.0 L 794.0,206 L 48.0,206 Z" fill="url(#actGrad)"/>
-  <path d="M 48.0,206.0 L 73.7,206.0 L 99.4,206.0 L 125.2,206.0 L 150.9,206.0 L 176.6,206.0 L 202.3,206.0 L 228.1,206.0 L 253.8,206.0 L 279.5,206.0 L 305.2,206.0 L 331.0,206.0 L 356.7,206.0 L 382.4,206.0 L 408.1,206.0 L 433.9,206.0 L 459.6,206.0 L 485.3,206.0 L 511.0,206.0 L 536.8,206.0 L 562.5,206.0 L 588.2,206.0 L 613.9,206.0 L 639.7,206.0 L 665.4,206.0 L 691.1,118.5 L 716.8,168.5 L 742.6,206.0 L 768.3,156.0 L 794.0,56.0" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 48.0,206.0 L 73.7,206.0 L 99.4,206.0 L 125.2,206.0 L 150.9,206.0 L 176.6,206.0 L 202.3,206.0 L 228.1,206.0 L 253.8,206.0 L 279.5,206.0 L 305.2,206.0 L 331.0,206.0 L 356.7,206.0 L 382.4,206.0 L 408.1,206.0 L 433.9,206.0 L 459.6,206.0 L 485.3,206.0 L 511.0,206.0 L 536.8,206.0 L 562.5,206.0 L 588.2,206.0 L 613.9,206.0 L 639.7,206.0 L 665.4,118.5 L 691.1,168.5 L 716.8,206.0 L 742.6,156.0 L 768.3,56.0 L 794.0,206.0 L 794.0,206 L 48.0,206 Z" fill="url(#actGrad)"/>
+  <path d="M 48.0,206.0 L 73.7,206.0 L 99.4,206.0 L 125.2,206.0 L 150.9,206.0 L 176.6,206.0 L 202.3,206.0 L 228.1,206.0 L 253.8,206.0 L 279.5,206.0 L 305.2,206.0 L 331.0,206.0 L 356.7,206.0 L 382.4,206.0 L 408.1,206.0 L 433.9,206.0 L 459.6,206.0 L 485.3,206.0 L 511.0,206.0 L 536.8,206.0 L 562.5,206.0 L 588.2,206.0 L 613.9,206.0 L 639.7,206.0 L 665.4,118.5 L 691.1,168.5 L 716.8,206.0 L 742.6,156.0 L 768.3,56.0 L 794.0,206.0" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 
-  <circle cx="691.1" cy="118.5" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-  <circle cx="716.8" cy="168.5" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-  <circle cx="768.3" cy="156.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-  <circle cx="794.0" cy="56.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <circle cx="665.4" cy="118.5" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <circle cx="691.1" cy="168.5" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <circle cx="742.6" cy="156.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <circle cx="768.3" cy="56.0" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
 
-  <text x="48.0" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Nov 12</text>
-  <text x="228.1" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Nov 19</text>
-  <text x="408.1" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Nov 26</text>
-  <text x="588.2" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Dec 3</text>
-  <text x="794.0" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Dec 11</text>
+  <text x="48.0" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Nov 13</text>
+  <text x="228.1" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Nov 20</text>
+  <text x="408.1" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Nov 27</text>
+  <text x="588.2" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Dec 4</text>
+  <text x="794.0" y="232" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Dec 12</text>
 </svg>
