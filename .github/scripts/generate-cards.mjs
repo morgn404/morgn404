@@ -357,16 +357,23 @@ function renderActivityGraph(days) {
   return minimalCard(W, H, inner);
 }
 
-function renderButtonBadge(label, value, dotColor = "#0969da") {
-  const lw = Math.max(48, label.length * 6.8 + 24);
-  const vw = Math.max(52, value.length * 7.1 + 20);
-  const totalW = lw + vw + 6;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="28" viewBox="0 0 ${totalW} 28" fill="none">
-  <rect x="0.5" y="0.5" width="${totalW - 1}" height="27" rx="13.5" fill="#ffffff" stroke="#e4e8ee"/>
-  <circle cx="13" cy="14" r="3.5" fill="${esc(dotColor)}"/>
-  <text x="22" y="18" fill="#6b7280" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">${esc(label)}</text>
-  <rect x="${lw + 2}" y="3.5" width="${vw}" height="21" rx="10.5" fill="#f6f8fa"/>
-  <text x="${lw + 2 + vw / 2}" y="17.5" text-anchor="middle" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="600">${esc(value)}</text>
+function renderButtonBadge(label, value, accentBg = "#fde047", iconPath = "") {
+  const iconSpace = iconPath ? 20 : 0;
+  const lw = Math.max(54, Math.ceil(label.length * 7.2) + 22 + iconSpace);
+  const vw = Math.max(46, Math.ceil(value.length * 7.6) + 22);
+  const btnW = lw + vw;
+  const btnH = 32;
+  const svgW = btnW + 5;
+  const svgH = btnH + 5;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${svgW}" height="${svgH}" viewBox="0 0 ${svgW} ${svgH}" fill="none">
+  <rect x="4" y="4" width="${btnW}" height="${btnH}" rx="6" fill="#000000"/>
+  <rect x="1" y="1" width="${btnW}" height="${btnH}" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <rect x="${lw}" y="1" width="${vw}" height="${btnH}" rx="6" fill="${esc(accentBg)}" stroke="#000000" stroke-width="2"/>
+  <rect x="${lw}" y="2" width="6" height="${btnH - 2}" fill="${esc(accentBg)}"/>
+  <line x1="${lw}" y1="1" x2="${lw}" y2="${btnH + 1}" stroke="#000000" stroke-width="2"/>
+  ${iconPath ? `<g transform="translate(11, 9)" fill="#000000">${iconPath}</g>` : ""}
+  <text x="${12 + iconSpace}" y="21" fill="#000000" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.4">${esc(label.toUpperCase())}</text>
+  <text x="${lw + vw / 2}" y="21" text-anchor="middle" fill="#000000" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="800">${esc(value)}</text>
 </svg>`;
 }
 
@@ -427,9 +434,13 @@ async function main() {
   fs.writeFileSync(path.join(OUT_DIR, "langs.svg"), renderLangsCard(langs));
   fs.writeFileSync(path.join(OUT_DIR, "streak.svg"), renderStreakCard(cc.contributionCalendar?.totalContributions || 0, streak));
   fs.writeFileSync(path.join(OUT_DIR, "activity.svg"), renderActivityGraph(days));
-  fs.writeFileSync(path.join(OUT_DIR, "btn-portfolio.svg"), renderButtonBadge("Portfolio", "k4ran909.dev", "#1a7f37"));
-  fs.writeFileSync(path.join(OUT_DIR, "btn-email.svg"), renderButtonBadge("Email", "karan@fluxnat.dev", "#0969da"));
-  fs.writeFileSync(path.join(OUT_DIR, "btn-repos.svg"), renderButtonBadge("Repos", `${user.repositories.totalCount || repos.length}`, "#8250df"));
+  const globeIcon = `<path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0ZM1.5 8a6.5 6.5 0 0 1 4.1-6.05A11.3 11.3 0 0 0 4.5 7.25H1.55A6.5 6.5 0 0 1 1.5 8Zm4.55 6.05A6.5 6.5 0 0 1 1.55 8.75H4.5c.14 2.02.66 3.92 1.55 5.3ZM7.25 14.44C6.37 13.06 5.83 11.02 5.7 8.75h1.55v5.69Zm0-7.19H5.7c.13-2.27.67-4.31 1.55-5.69v5.69Zm1.5-5.69c.88 1.38 1.42 3.42 1.55 5.69H8.75V1.56Zm0 12.88V8.75h1.55c-.13 2.27-.67 4.31-1.55 5.69Zm1.7-.39c.89-1.38 1.41-3.28 1.55-5.3h2.95a6.5 6.5 0 0 1-4.5 5.3Zm1.55-6.8A11.3 11.3 0 0 0 10.4 1.95 6.5 6.5 0 0 1 14.45 7.25H12Z"/>`;
+  const mailIcon = `<path d="M1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25v-8.5C0 2.784.784 2 1.75 2ZM1.5 5.095v7.155c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V5.095L8.42 9.15a.75.75 0 0 1-.84 0L1.5 5.095Zm12.75-1.595H1.75a.25.25 0 0 0-.19.088L8 7.88l6.44-4.292a.25.25 0 0 0-.19-.088Z"/>`;
+  const repoIcon = `<path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>`;
+
+  fs.writeFileSync(path.join(OUT_DIR, "btn-portfolio.svg"), renderButtonBadge("Portfolio", "k4ran909.dev", "#86efac", globeIcon));
+  fs.writeFileSync(path.join(OUT_DIR, "btn-email.svg"), renderButtonBadge("Email", "karan@fluxnat.dev", "#93c5fd", mailIcon));
+  fs.writeFileSync(path.join(OUT_DIR, "btn-repos.svg"), renderButtonBadge("Repos", `${user.repositories.totalCount || repos.length}`, "#fde047", repoIcon));
 
   console.log("Generated 9 minimal SVGs in", OUT_DIR);
 }

@@ -8,16 +8,7 @@
   </a>
 
   <p>
-    <a href="https://k4ran909.dev">
-      <img src="./assets/btn-portfolio.svg" alt="Portfolio" />
-    </a>
-    <a href="mailto:karan@fluxnat.dev">
-      <img src="./assets/btn-email.svg" alt="Email" />
-    </a>
-    <a href="https://github.com/morgn404?tab=repositories">
-      <img src="./assets/btn-repos.svg" alt="Repositories" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=morgn404&label=VIEWS&color=0969da&style=flat-square" alt="Profile Views" />
+    <a href="https://k4ran909.dev"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="mailto:karan@fluxnat.dev"><img src="./assets/btn-email.svg" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/morgn404?tab=repositories"><img src="./assets/btn-repos.svg" alt="Repositories" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=morgn404&label=VIEWS&color=a855f7&style=for-the-badge" height="33" alt="Profile Views" />
   </p>
 </div>
 
