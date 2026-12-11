@@ -437,10 +437,24 @@ async function main() {
   const globeIcon = `<path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0ZM1.5 8a6.5 6.5 0 0 1 4.1-6.05A11.3 11.3 0 0 0 4.5 7.25H1.55A6.5 6.5 0 0 1 1.5 8Zm4.55 6.05A6.5 6.5 0 0 1 1.55 8.75H4.5c.14 2.02.66 3.92 1.55 5.3ZM7.25 14.44C6.37 13.06 5.83 11.02 5.7 8.75h1.55v5.69Zm0-7.19H5.7c.13-2.27.67-4.31 1.55-5.69v5.69Zm1.5-5.69c.88 1.38 1.42 3.42 1.55 5.69H8.75V1.56Zm0 12.88V8.75h1.55c-.13 2.27-.67 4.31-1.55 5.69Zm1.7-.39c.89-1.38 1.41-3.28 1.55-5.3h2.95a6.5 6.5 0 0 1-4.5 5.3Zm1.55-6.8A11.3 11.3 0 0 0 10.4 1.95 6.5 6.5 0 0 1 14.45 7.25H12Z"/>`;
   const mailIcon = `<path d="M1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25v-8.5C0 2.784.784 2 1.75 2ZM1.5 5.095v7.155c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V5.095L8.42 9.15a.75.75 0 0 1-.84 0L1.5 5.095Zm12.75-1.595H1.75a.25.25 0 0 0-.19.088L8 7.88l6.44-4.292a.25.25 0 0 0-.19-.088Z"/>`;
   const repoIcon = `<path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>`;
+  const eyeIcon = `<path d="M8 2c1.981 0 3.671.992 4.933 2.078 1.27 1.091 2.187 2.345 2.637 3.023a1.62 1.62 0 0 1 0 1.798c-.45.678-1.367 1.932-2.637 3.023C11.67 13.008 9.981 14 8 14c-1.981 0-3.671-.992-4.933-2.078C1.797 10.83.88 9.576.43 8.898a1.62 1.62 0 0 1 0-1.798c.45-.677 1.367-1.931 2.637-3.022C4.33 2.992 6.019 2 8 2ZM1.679 7.932a.12.12 0 0 0 0 .136c.411.622 1.241 1.75 2.366 2.717C5.176 11.758 6.527 12.5 8 12.5c1.473 0 2.825-.742 3.955-1.715 1.124-.967 1.954-2.096 2.366-2.717a.12.12 0 0 0 0-.136c-.412-.621-1.242-1.75-2.366-2.717C10.824 4.242 9.473 3.5 8 3.5c-1.473 0-2.824.742-3.955 1.715-1.124.967-1.954 2.096-2.366 2.717ZM8 10a2 2 0 1 1-.001-3.999A2 2 0 0 1 8 10Z"/>`;
 
-  fs.writeFileSync(path.join(OUT_DIR, "btn-portfolio.svg"), renderButtonBadge("Portfolio", "k4ran909.dev", "#86efac", globeIcon));
-  fs.writeFileSync(path.join(OUT_DIR, "btn-email.svg"), renderButtonBadge("Email", "karan@fluxnat.dev", "#93c5fd", mailIcon));
-  fs.writeFileSync(path.join(OUT_DIR, "btn-repos.svg"), renderButtonBadge("Repos", `${user.repositories.totalCount || repos.length}`, "#fde047", repoIcon));
+  let views = "28";
+  try {
+    const vRes = await fetch(`https://komarev.com/ghpvc/?username=${encodeURIComponent(USERNAME)}`);
+    if (vRes.ok) {
+      const vSvg = await vRes.text();
+      const m = vSvg.match(/>(\d+)<\/text>\s*<\/g>/);
+      if (m) views = m[1];
+    }
+  } catch {
+    // Keep fallback count if counter endpoint is temporarily unreachable
+  }
+
+  fs.writeFileSync(path.join(OUT_DIR, "nb-portfolio.svg"), renderButtonBadge("Portfolio", "k4ran909.dev", "#86efac", globeIcon));
+  fs.writeFileSync(path.join(OUT_DIR, "nb-email.svg"), renderButtonBadge("Email", "karan@fluxnat.dev", "#93c5fd", mailIcon));
+  fs.writeFileSync(path.join(OUT_DIR, "nb-repos.svg"), renderButtonBadge("Repos", `${user.repositories.totalCount || repos.length}`, "#fde047", repoIcon));
+  fs.writeFileSync(path.join(OUT_DIR, "nb-views.svg"), renderButtonBadge("Views", views, "#d8b4fe", eyeIcon));
 
   console.log("Generated 9 minimal SVGs in", OUT_DIR);
 }
