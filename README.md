@@ -23,25 +23,25 @@
 
 ---
 
-### `// About Me`
+### About
 
-- 🛠️ Building practical **networking utilities, web terminals, and backend tools** in **Go** and **TypeScript**
-- 🚀 Currently working on **[WebSSH](https://github.com/morgn404/WebSSH)** & **[Tailscale](https://github.com/morgn404/Tailscale)**
-- 🌱 Exploring distributed systems, self-hosted infrastructure, and secure remote access
-- ⚡ Open to collaborations, internships/engineering roles, and interesting systems projects
-- 🌐 Portfolio: **[k4ran909.dev](https://k4ran909.dev)** · 📫 **[karan@fluxnat.dev](mailto:karan@fluxnat.dev)**
+I'm Morgan — building networking utilities, web terminals, and backend services with **Go**, **TypeScript**, and **Python**.
+
+- **Currently building:** [WebSSH](https://github.com/morgn404/WebSSH) & [Tailscale](https://github.com/morgn404/Tailscale)
+- **Focus:** Self-hosted infrastructure, tunneling & mesh networking, and developer tools
+- **Portfolio:** [k4ran909.dev](https://k4ran909.dev) · **Email:** [karan@fluxnat.dev](mailto:karan@fluxnat.dev)
 
 ---
 
-### `// Tech Stack`
+### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=go,ts,js,nodejs,docker,linux,bash,git,github,vscode&theme=light" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=go,ts,js,py,html,css,nodejs,docker,linux,git&theme=light" alt="Tech Stack" />
 </div>
 
 ---
 
-### `// Featured Repositories (Live)`
+### Featured Repositories
 
 <div align="center">
   <a href="https://github.com/morgn404/WebSSH">
@@ -54,7 +54,7 @@
 
 ---
 
-### `// Real-Time GitHub Analytics`
+### GitHub Analytics
 
 <div align="center">
   <img height="175" src="./assets/stats.svg" alt="morgn404 GitHub stats" />
