@@ -16,11 +16,7 @@
 
 ### About
 
-I'm Morgan — building networking utilities, web terminals, and backend services with **Go**, **TypeScript**, and **Python**.
-
-- **Currently building:** [WebSSH](https://github.com/morgn404/WebSSH) & [Tailscale](https://github.com/morgn404/Tailscale)
-- **Focus:** Self-hosted infrastructure, tunneling & mesh networking, and developer tools
-- **Portfolio:** [k4ran909.dev](https://k4ran909.dev) · **Email:** [karan@fluxnat.dev](mailto:karan@fluxnat.dev)
+I'm Morgan, a software builder focused on networking utilities, web terminals, and backend tools with **Go**, **TypeScript**, and **Python**. Right now I'm working on [WebSSH](https://github.com/morgn404/WebSSH) and [Tailscale](https://github.com/morgn404/Tailscale), exploring self-hosted infrastructure, tunneling, and developer tooling. You can see more of my work at [k4ran909.dev](https://k4ran909.dev) or reach me at [karan@fluxnat.dev](mailto:karan@fluxnat.dev).
 
 ---
 
