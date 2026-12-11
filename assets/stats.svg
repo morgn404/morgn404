@@ -1,72 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="452" height="214" viewBox="0 0 452 214" fill="none">
-  <defs>
-    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0969da"/>
-      <stop offset="50%" stop-color="#54aeff"/>
-      <stop offset="100%" stop-color="#1a7f37"/>
-    </linearGradient>
-    <clipPath id="cardClip"><rect x="0.5" y="0.5" width="451" height="213" rx="12"/></clipPath>
-  </defs>
-  <rect x="0.5" y="2.5" width="451" height="211" rx="12" fill="#e6ebf1"/>
-  <rect x="0.5" y="0.5" width="451" height="211" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-  <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="452" height="4" fill="url(#accentBar)"/>
-    
-  <text x="20" y="34" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">morgn404's <tspan fill="#0969da">GitHub Stats</tspan></text>
-  <g transform="translate(330, 14)">
-    <rect x="0" y="1.5" width="102" height="22" rx="8" fill="#dfe5ec"/>
-    <rect x="0" y="0" width="102" height="22" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="51" y="14.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">LIVE STATS</text>
-  </g>
-  <g transform="translate(20, 56)">
-    <rect x="0" y="1.5" width="296" height="24" rx="8" fill="#dfe5ec"/>
-    <rect x="0" y="0" width="296" height="24" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="12" y="16" fill="#bf8700" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">★</text>
-         <text x="28" y="16" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Stars Earned</text>
-         <rect x="238" y="3" width="50" height="18" rx="5" fill="#ffffff" stroke="#d0d7de"/>
-         <text x="263" y="15.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">0</text>
-  </g>
-  <g transform="translate(20, 85)">
-    <rect x="0" y="1.5" width="296" height="24" rx="8" fill="#dfe5ec"/>
-    <rect x="0" y="0" width="296" height="24" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="12" y="16" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">⚡</text>
-         <text x="28" y="16" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Commits (1y)</text>
-         <rect x="238" y="3" width="50" height="18" rx="5" fill="#ffffff" stroke="#d0d7de"/>
-         <text x="263" y="15.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">11</text>
-  </g>
-  <g transform="translate(20, 114)">
-    <rect x="0" y="1.5" width="296" height="24" rx="8" fill="#dfe5ec"/>
-    <rect x="0" y="0" width="296" height="24" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="12" y="16" fill="#1a7f37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">⎇</text>
-         <text x="28" y="16" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Pull Requests</text>
-         <rect x="238" y="3" width="50" height="18" rx="5" fill="#ffffff" stroke="#d0d7de"/>
-         <text x="263" y="15.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">1</text>
-  </g>
-  <g transform="translate(20, 143)">
-    <rect x="0" y="1.5" width="296" height="24" rx="8" fill="#dfe5ec"/>
-    <rect x="0" y="0" width="296" height="24" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="12" y="16" fill="#8250df" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">◎</text>
-         <text x="28" y="16" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Issues Opened</text>
-         <rect x="238" y="3" width="50" height="18" rx="5" fill="#ffffff" stroke="#d0d7de"/>
-         <text x="263" y="15.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">0</text>
-  </g>
-  <g transform="translate(20, 172)">
-    <rect x="0" y="1.5" width="296" height="24" rx="8" fill="#dfe5ec"/>
-    <rect x="0" y="0" width="296" height="24" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="12" y="16" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">◫</text>
-         <text x="28" y="16" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Repositories</text>
-         <rect x="238" y="3" width="50" height="18" rx="5" fill="#ffffff" stroke="#d0d7de"/>
-         <text x="263" y="15.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">8</text>
-  </g>
-  <g transform="translate(330, 56)">
-    <rect x="0" y="1.5" width="102" height="140" rx="8" fill="#dfe5ec"/>
-    <rect x="0" y="0" width="102" height="140" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-    
-    <circle cx="51" cy="58" r="34" stroke="#dfe5ec" stroke-width="6" fill="#ffffff"/>
-    <circle cx="51" cy="58" r="34" stroke="#0969da" stroke-width="6" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="68.4" transform="rotate(-90 51 58)"/>
-    <text x="51" y="65" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">A</text>
-    <text x="51" y="114" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Activity Rank</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="200" viewBox="0 0 452 200" fill="none">
+  <rect x="0.5" y="0.5" width="451" height="199" rx="14" fill="#ffffff" stroke="#e4e8ee"/>
   
-  </g>
+  <text x="24" y="34" fill="#111827" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">morgn404 <tspan fill="#9ca3af" font-weight="400">/ stats</tspan></text>
+  <line x1="318" y1="26" x2="318" y2="180" stroke="#f1f3f5"/>
+  
+  <text x="24" y="66" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Stars</text>
+  <text x="296" y="66" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">0</text>
+  <line x1="24" y1="75" x2="296" y2="75" stroke="#f3f4f6"/>
+
+  <text x="24" y="93" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Commits</text>
+  <text x="296" y="93" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">11</text>
+  <line x1="24" y1="102" x2="296" y2="102" stroke="#f3f4f6"/>
+
+  <text x="24" y="120" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Pull Requests</text>
+  <text x="296" y="120" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">1</text>
+  <line x1="24" y1="129" x2="296" y2="129" stroke="#f3f4f6"/>
+
+  <text x="24" y="147" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Issues</text>
+  <text x="296" y="147" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">0</text>
+  <line x1="24" y1="156" x2="296" y2="156" stroke="#f3f4f6"/>
+
+  <text x="24" y="174" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Repositories</text>
+  <text x="296" y="174" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">8</text>
+  
+  <g transform="translate(384, 96)">
+    <circle cx="0" cy="0" r="32" stroke="#f1f5f9" stroke-width="4.5" fill="none"/>
+    <circle cx="0" cy="0" r="32" stroke="#0969da" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="201.1" stroke-dashoffset="64.3" transform="rotate(-90)"/>
+    <text x="0" y="7" text-anchor="middle" fill="#111827" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">A</text>
+    <text x="0" y="54" text-anchor="middle" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1">RANK</text>
   </g>
 </svg>

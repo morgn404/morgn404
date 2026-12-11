@@ -38,7 +38,6 @@ query($login: String!) {
       restrictedContributionsCount
       totalPullRequestContributions
       totalIssueContributions
-      totalRepositoriesWithContributedCommits
       contributionCalendar {
         totalContributions
         weeks {
@@ -139,29 +138,16 @@ function computeGrade(stats) {
   return { label: "B+", pct: 0.56 };
 }
 
-function cardFrame(w, h, inner) {
+function minimalCard(w, h, inner) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none">
-  <defs>
-    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0969da"/>
-      <stop offset="50%" stop-color="#54aeff"/>
-      <stop offset="100%" stop-color="#1a7f37"/>
-    </linearGradient>
-    <clipPath id="cardClip"><rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="12"/></clipPath>
-  </defs>
-  <rect x="0.5" y="2.5" width="${w - 1}" height="${h - 3}" rx="12" fill="#e6ebf1"/>
-  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 3}" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-  <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="${w}" height="4" fill="url(#accentBar)"/>
-    ${inner}
-  </g>
+  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="14" fill="#ffffff" stroke="#e4e8ee"/>
+  ${inner}
 </svg>`;
 }
 
-function buttonPlate(x, y, w, h, content) {
+function pill(x, y, w, h, content, bg = "#f6f8fa", stroke = "#e6ebf1") {
   return `<g transform="translate(${x}, ${y})">
-    <rect x="0" y="1.5" width="${w}" height="${h}" rx="8" fill="#dfe5ec"/>
-    <rect x="0" y="0" width="${w}" height="${h}" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="0" y="0" width="${w}" height="${h}" rx="${Math.round(h / 2)}" fill="${bg}" stroke="${stroke}"/>
     ${content}
   </g>`;
 }
@@ -169,164 +155,156 @@ function buttonPlate(x, y, w, h, content) {
 function renderPinCard(repoName, repoObj) {
   const name = repoObj?.name || repoName;
   const desc = repoObj?.description || "Building in public — description coming soon.";
-  const lines = wrapText(desc, 46, 2);
+  const lines = wrapText(desc, 48, 2);
   const lang = repoObj?.primaryLanguage?.name || "Code";
   const langColor = repoObj?.primaryLanguage?.color || "#0969da";
   const stars = repoObj?.stargazerCount ?? 0;
   const forks = repoObj?.forkCount ?? 0;
   const vis = repoObj?.isPrivate ? "Private" : "Public";
 
-  const langPlateW = Math.max(76, lang.length * 7.2 + 34);
-  const starPlateX = 18 + langPlateW + 8;
+  const langW = Math.max(70, lang.length * 7 + 30);
 
   const inner = `
-  <g transform="translate(18, 22)">
-    <rect x="0" y="-2" width="26" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-    <path transform="translate(5, 2)" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="#0969da"/>
-    <text x="34" y="15" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">${esc(name)}</text>
-    ${buttonPlate(306, -2, 58, 22, `<text x="29" y="15" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">${esc(vis)}</text>`)}
+  <g transform="translate(22, 22)">
+    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="#8b949e"/>
+    <text x="24" y="13" fill="#111827" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">${esc(name)}</text>
+    ${pill(304, -3, 52, 20, `<text x="26" y="13.5" text-anchor="middle" fill="#6b7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500">${esc(vis)}</text>`)}
   </g>
-  <text x="18" y="62" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5">
-    <tspan x="18" dy="0">${esc(lines[0] || "")}</tspan>
-    ${lines[1] ? `<tspan x="18" dy="18">${esc(lines[1])}</tspan>` : ""}
+  <text x="22" y="58" fill="#6b7280" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">
+    <tspan x="22" dy="0">${esc(lines[0] || "")}</tspan>
+    ${lines[1] ? `<tspan x="22" dy="18">${esc(lines[1])}</tspan>` : ""}
   </text>
-  ${buttonPlate(18, 98, langPlateW, 24, `
-    <circle cx="13" cy="12" r="4.5" fill="${esc(langColor)}"/>
-    <text x="24" y="16" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">${esc(lang)}</text>
+  ${pill(22, 96, langW, 22, `
+    <circle cx="12" cy="11" r="4" fill="${esc(langColor)}"/>
+    <text x="22" y="14.5" fill="#374151" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">${esc(lang)}</text>
   `)}
-  ${buttonPlate(starPlateX, 98, 56, 24, `
-    <text x="28" y="16" text-anchor="middle" fill="#1f2328" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600">★ ${stars}</text>
-  `)}
-  ${buttonPlate(starPlateX + 64, 98, 56, 24, `
-    <text x="28" y="16" text-anchor="middle" fill="#1f2328" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600">⑂ ${forks}</text>
-  `)}`;
+  <text x="${22 + langW + 14}" y="111" fill="#6b7280" font-family="Consolas, ui-monospace, monospace" font-size="11.5">★ ${stars}   ⑂ ${forks}</text>`;
 
-  return cardFrame(400, 140, inner);
+  return minimalCard(400, 134, inner);
 }
 
 function renderStatsCard(stats) {
   const grade = computeGrade(stats);
-  const r = 34;
+  const r = 32;
   const circ = 2 * Math.PI * r;
   const dashOffset = (circ * (1 - grade.pct)).toFixed(1);
 
-  const plates = [
-    ["Stars Earned", stats.totalStars, "#bf8700", "★"],
-    ["Commits (1y)", stats.totalCommits, "#0969da", "⚡"],
-    ["Pull Requests", stats.prs, "#1a7f37", "⎇"],
-    ["Issues Opened", stats.issues, "#8250df", "◎"],
-    ["Repositories", stats.repos, "#1f2328", "◫"],
+  const rows = [
+    ["Stars", stats.totalStars],
+    ["Commits", stats.totalCommits],
+    ["Pull Requests", stats.prs],
+    ["Issues", stats.issues],
+    ["Repositories", stats.repos],
   ];
 
-  const plateMarkup = plates
-    .map(([label, val, color, icon], idx) => {
-      const y = 56 + idx * 29;
-      return buttonPlate(
-        20,
-        y,
-        296,
-        24,
-        `<text x="12" y="16" fill="${color}" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">${icon}</text>
-         <text x="28" y="16" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">${esc(label)}</text>
-         <rect x="238" y="3" width="50" height="18" rx="5" fill="#ffffff" stroke="#d0d7de"/>
-         <text x="263" y="15.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">${val}</text>`
-      );
+  const listMarkup = rows
+    .map(([label, val], idx) => {
+      const y = 66 + idx * 27;
+      const line = idx < rows.length - 1 ? `<line x1="24" y1="${y + 9}" x2="296" y2="${y + 9}" stroke="#f3f4f6"/>` : "";
+      return `
+  <text x="24" y="${y}" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">${esc(label)}</text>
+  <text x="296" y="${y}" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">${val}</text>
+  ${line}`;
     })
-    .join("\n  ");
+    .join("\n");
 
   const inner = `
-  <text x="20" y="34" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">${esc(USERNAME)}'s <tspan fill="#0969da">GitHub Stats</tspan></text>
-  ${buttonPlate(330, 14, 102, 22, `<text x="51" y="14.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">LIVE STATS</text>`)}
-  ${plateMarkup}
-  ${buttonPlate(330, 56, 102, 140, `
-    <circle cx="51" cy="58" r="${r}" stroke="#dfe5ec" stroke-width="6" fill="#ffffff"/>
-    <circle cx="51" cy="58" r="${r}" stroke="#0969da" stroke-width="6" stroke-linecap="round" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${dashOffset}" transform="rotate(-90 51 58)"/>
-    <text x="51" y="65" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">${grade.label}</text>
-    <text x="51" y="114" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Activity Rank</text>
-  `)}`;
+  <text x="24" y="34" fill="#111827" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">${esc(USERNAME)} <tspan fill="#9ca3af" font-weight="400">/ stats</tspan></text>
+  <line x1="318" y1="26" x2="318" y2="180" stroke="#f1f3f5"/>
+  ${listMarkup}
+  <g transform="translate(384, 96)">
+    <circle cx="0" cy="0" r="${r}" stroke="#f1f5f9" stroke-width="4.5" fill="none"/>
+    <circle cx="0" cy="0" r="${r}" stroke="#0969da" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${dashOffset}" transform="rotate(-90)"/>
+    <text x="0" y="7" text-anchor="middle" fill="#111827" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">${grade.label}</text>
+    <text x="0" y="54" text-anchor="middle" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1">RANK</text>
+  </g>`;
 
-  return cardFrame(452, 214, inner);
+  return minimalCard(452, 200, inner);
 }
 
 function renderLangsCard(langs) {
   const top = langs.slice(0, 6);
   const total = top.reduce((a, b) => a + b.size, 0) || 1;
-  let xCursor = 20;
-  const barW = 316;
+  let xCursor = 24;
+  const barW = 308;
 
   const segments = top.map((l) => {
     const w = Math.max(3, (l.size / total) * barW);
-    const seg = `<rect x="${xCursor.toFixed(1)}" y="54" width="${w.toFixed(1)}" height="12" fill="${esc(l.color)}"/>`;
+    const seg = `<rect x="${xCursor.toFixed(1)}" y="52" width="${w.toFixed(1)}" height="8" fill="${esc(l.color)}"/>`;
     xCursor += w;
     return seg;
   });
 
-  const plates = top
+  const items = top
     .map((l, idx) => {
       const col = idx % 2;
       const row = Math.floor(idx / 2);
-      const x = 20 + col * 162;
-      const y = 82 + row * 40;
+      const x = 24 + col * 160;
+      const y = 84 + row * 36;
       const pct = ((l.size / total) * 100).toFixed(1);
-      return buttonPlate(
+      return pill(
         x,
         y,
-        154,
-        32,
-        `<circle cx="14" cy="16" r="5" fill="${esc(l.color)}"/>
-         <text x="25" y="20" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">${esc(l.name)}</text>
-         <rect x="104" y="6" width="42" height="20" rx="5" fill="#ffffff" stroke="#d0d7de"/>
-         <text x="125" y="19.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">${pct}%</text>`
+        148,
+        28,
+        `<circle cx="13" cy="14" r="4" fill="${esc(l.color)}"/>
+         <text x="23" y="18" fill="#1f2937" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">${esc(l.name)}</text>
+         <text x="138" y="18" text-anchor="end" fill="#6b7280" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="600">${pct}%</text>`,
+        "#f9fafb",
+        "#eceff3"
       );
     })
     .join("\n  ");
 
   const inner = `
-  <text x="20" y="34" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Most Used <tspan fill="#0969da">Languages</tspan></text>
-  <clipPath id="barClip"><rect x="20" y="54" width="${barW}" height="12" rx="6"/></clipPath>
+  <text x="24" y="34" fill="#111827" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Languages</text>
+  <clipPath id="barClip"><rect x="24" y="52" width="${barW}" height="8" rx="4"/></clipPath>
   <g clip-path="url(#barClip)">
-    <rect x="20" y="54" width="${barW}" height="12" fill="#eaeef2"/>
+    <rect x="24" y="52" width="${barW}" height="8" fill="#f1f5f9"/>
     ${segments.join("\n    ")}
   </g>
-  ${plates}`;
+  ${items}`;
 
-  return cardFrame(356, 214, inner);
+  return minimalCard(356, 200, inner);
 }
 
 function renderStreakCard(totalContribs, streak) {
-  const curRange = streak.currentStart ? `${fmtDate(streak.currentStart)} - ${fmtDate(streak.currentEnd)}` : "No active streak";
-  const longRange = streak.longestStart ? `${fmtDate(streak.longestStart)} - ${fmtDate(streak.longestEnd)}` : "—";
-  const totRange = streak.firstActive ? `${fmtDate(streak.firstActive)} - Present` : "Last 12 months";
+  const curRange = streak.currentStart ? `${fmtDate(streak.currentStart)} – ${fmtDate(streak.currentEnd)}` : "No active streak";
+  const longRange = streak.longestStart ? `${fmtDate(streak.longestStart)} – ${fmtDate(streak.longestEnd)}` : "—";
+  const totRange = streak.firstActive ? `Since ${fmtDate(streak.firstActive)}` : "Last 12 months";
 
   const inner = `
-  ${buttonPlate(16, 18, 154, 134, `
-    <text x="77" y="56" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">${totalContribs}</text>
-    <text x="77" y="84" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Total Contributions</text>
-    <text x="77" y="106" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">${esc(totRange)}</text>
-  `)}
-  ${buttonPlate(183, 18, 154, 134, `
-    <circle cx="77" cy="48" r="30" stroke="#0969da" stroke-width="4.5" fill="#ffffff"/>
-    <text x="77" y="56" text-anchor="middle" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">${streak.current}</text>
-    <text x="77" y="98" text-anchor="middle" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Current Streak</text>
-    <text x="77" y="118" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">${esc(curRange)}</text>
-  `)}
-  ${buttonPlate(350, 18, 154, 134, `
-    <text x="77" y="56" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">${streak.longest}</text>
-    <text x="77" y="84" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Longest Streak</text>
-    <text x="77" y="106" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">${esc(longRange)}</text>
-  `)}`;
+  <line x1="173" y1="28" x2="173" y2="122" stroke="#f1f3f5"/>
+  <line x1="347" y1="28" x2="347" y2="122" stroke="#f1f3f5"/>
 
-  return cardFrame(520, 174, inner);
+  <text x="86" y="42" text-anchor="middle" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1.2">CONTRIBUTIONS</text>
+  <text x="86" y="84" text-anchor="middle" fill="#111827" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">${totalContribs}</text>
+  <text x="86" y="114" text-anchor="middle" fill="#6b7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">${esc(totRange)}</text>
+
+  <g transform="translate(260, 62)">
+    <circle cx="0" cy="0" r="34" stroke="#eff6ff" stroke-width="6" fill="none"/>
+    <circle cx="0" cy="0" r="34" stroke="#0969da" stroke-width="3" stroke-linecap="round" stroke-dasharray="178 36" transform="rotate(-90)"/>
+    <circle cx="0" cy="-34" r="3.5" fill="#0969da"/>
+    <text x="0" y="9" text-anchor="middle" fill="#0969da" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">${streak.current}</text>
+  </g>
+  <text x="260" y="114" text-anchor="middle" fill="#111827" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Current Streak</text>
+  <text x="260" y="131" text-anchor="middle" fill="#6b7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">${esc(curRange)}</text>
+
+  <text x="434" y="42" text-anchor="middle" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1.2">LONGEST</text>
+  <text x="434" y="84" text-anchor="middle" fill="#111827" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">${streak.longest}<tspan fill="#9ca3af" font-size="15" font-weight="500">d</tspan></text>
+  <text x="434" y="114" text-anchor="middle" fill="#6b7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">${esc(longRange)}</text>`;
+
+  return minimalCard(520, 150, inner);
 }
 
 function renderActivityGraph(days) {
   const recent = days.slice(-30);
   const W = 820;
-  const H = 264;
-  const padL = 52;
+  const H = 246;
+  const padL = 48;
   const padR = 26;
-  const padT = 60;
-  const padB = 42;
+  const padT = 56;
+  const padB = 40;
   const plotW = W - padL - padR;
   const plotH = H - padT - padB;
   const maxVal = Math.max(4, ...recent.map((d) => d.contributionCount));
@@ -346,51 +324,49 @@ function renderActivityGraph(days) {
   const inner = `
   <defs>
     <linearGradient id="actGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#0969da" stop-opacity="0.01"/>
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0.0"/>
     </linearGradient>
   </defs>
-  <text x="24" y="34" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">30-Day <tspan fill="#0969da">Contribution Activity</tspan></text>
-  ${buttonPlate(580, 14, 102, 24, `<text x="51" y="16" text-anchor="middle" fill="#1f2328" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="700">PEAK: ${peak}/day</text>`)}
-  ${buttonPlate(690, 14, 106, 24, `<text x="53" y="16" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="700">HOURLY SYNC</text>`)}
+  <text x="24" y="34" fill="#111827" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Activity <tspan fill="#9ca3af" font-weight="400">/ 30 days</tspan></text>
+  ${pill(704, 16, 92, 22, `<text x="46" y="14.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600">PEAK ${peak}/DAY</text>`, "#eff6ff", "#dbeafe")}
 
   ${yTicks
     .map((val) => {
       const y = padT + plotH - (val / maxVal) * plotH;
-      return `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="#eaeef2" stroke-dasharray="3 3"/>
-  <text x="${padL - 10}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="11">${val}</text>`;
+      return `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="#f3f4f6"/>
+  <text x="${padL - 10}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10.5">${val}</text>`;
     })
     .join("\n  ")}
 
   <path d="${areaD}" fill="url(#actGrad)"/>
-  <path d="${lineD}" stroke="#0969da" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="${lineD}" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 
   ${pts
     .filter((p) => p.contributionCount > 0)
-    .map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4" fill="#ffffff" stroke="#0969da" stroke-width="2.2"/>`)
+    .map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>`)
     .join("\n  ")}
 
   ${xTickIndices
     .map((idx) => {
       const p = pts[idx];
-      return `<text x="${p.x.toFixed(1)}" y="${H - 16}" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">${esc(fmtDate(p.date))}</text>`;
+      return `<text x="${p.x.toFixed(1)}" y="${H - 14}" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">${esc(fmtDate(p.date))}</text>`;
     })
     .join("\n  ")}`;
 
-  return cardFrame(W, H, inner);
+  return minimalCard(W, H, inner);
 }
 
 function renderButtonBadge(label, value, dotColor = "#0969da") {
-  const lw = Math.max(54, label.length * 7.2 + 24);
-  const vw = Math.max(56, value.length * 7.4 + 24);
-  const totalW = lw + vw + 4;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="32" viewBox="0 0 ${totalW} 32" fill="none">
-  <rect x="0.5" y="2" width="${totalW - 1}" height="29" rx="8" fill="#dfe5ec"/>
-  <rect x="0.5" y="0.5" width="${totalW - 1}" height="29" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-  <circle cx="13" cy="15" r="4" fill="${esc(dotColor)}"/>
-  <text x="22" y="19" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">${esc(label)}</text>
-  <rect x="${lw + 2}" y="4" width="${vw - 2}" height="22" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-  <text x="${lw + 1 + (vw - 2) / 2}" y="18.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">${esc(value)}</text>
+  const lw = Math.max(48, label.length * 6.8 + 24);
+  const vw = Math.max(52, value.length * 7.1 + 20);
+  const totalW = lw + vw + 6;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="28" viewBox="0 0 ${totalW} 28" fill="none">
+  <rect x="0.5" y="0.5" width="${totalW - 1}" height="27" rx="13.5" fill="#ffffff" stroke="#e4e8ee"/>
+  <circle cx="13" cy="14" r="3.5" fill="${esc(dotColor)}"/>
+  <text x="22" y="18" fill="#6b7280" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">${esc(label)}</text>
+  <rect x="${lw + 2}" y="3.5" width="${vw}" height="21" rx="10.5" fill="#f6f8fa"/>
+  <text x="${lw + 2 + vw / 2}" y="17.5" text-anchor="middle" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="600">${esc(value)}</text>
 </svg>`;
 }
 
@@ -451,11 +427,11 @@ async function main() {
   fs.writeFileSync(path.join(OUT_DIR, "langs.svg"), renderLangsCard(langs));
   fs.writeFileSync(path.join(OUT_DIR, "streak.svg"), renderStreakCard(cc.contributionCalendar?.totalContributions || 0, streak));
   fs.writeFileSync(path.join(OUT_DIR, "activity.svg"), renderActivityGraph(days));
-  fs.writeFileSync(path.join(OUT_DIR, "btn-portfolio.svg"), renderButtonBadge("PORTFOLIO", "k4ran909.dev", "#1a7f37"));
-  fs.writeFileSync(path.join(OUT_DIR, "btn-email.svg"), renderButtonBadge("EMAIL", "karan@fluxnat.dev", "#0969da"));
-  fs.writeFileSync(path.join(OUT_DIR, "btn-repos.svg"), renderButtonBadge("REPOS", `${user.repositories.totalCount || repos.length} total`, "#8250df"));
+  fs.writeFileSync(path.join(OUT_DIR, "btn-portfolio.svg"), renderButtonBadge("Portfolio", "k4ran909.dev", "#1a7f37"));
+  fs.writeFileSync(path.join(OUT_DIR, "btn-email.svg"), renderButtonBadge("Email", "karan@fluxnat.dev", "#0969da"));
+  fs.writeFileSync(path.join(OUT_DIR, "btn-repos.svg"), renderButtonBadge("Repos", `${user.repositories.totalCount || repos.length}`, "#8250df"));
 
-  console.log("Generated 9 button-plate SVGs in", OUT_DIR);
+  console.log("Generated 9 minimal SVGs in", OUT_DIR);
 }
 
 main().catch((err) => {

@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="213.8" height="32" viewBox="0 0 213.8 32" fill="none">
-  <rect x="0.5" y="2" width="212.8" height="29" rx="8" fill="#dfe5ec"/>
-  <rect x="0.5" y="0.5" width="212.8" height="29" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-  <circle cx="13" cy="15" r="4" fill="#0969da"/>
-  <text x="22" y="19" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">EMAIL</text>
-  <rect x="62" y="4" width="147.8" height="22" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-  <text x="134.9" y="18.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">karan@fluxnat.dev</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="204.7" height="28" viewBox="0 0 204.7 28" fill="none">
+  <rect x="0.5" y="0.5" width="203.7" height="27" rx="13.5" fill="#ffffff" stroke="#e4e8ee"/>
+  <circle cx="13" cy="14" r="3.5" fill="#0969da"/>
+  <text x="22" y="18" fill="#6b7280" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Email</text>
+  <rect x="60" y="3.5" width="140.7" height="21" rx="10.5" fill="#f6f8fa"/>
+  <text x="130.35" y="17.5" text-anchor="middle" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="600">karan@fluxnat.dev</text>
 </svg>
