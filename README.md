@@ -45,10 +45,10 @@
 
 <div align="center">
   <a href="https://github.com/morgn404/WebSSH">
-    <img src="https://gh-readme-stats.vercel.app/api/pin/?username=morgn404&repo=WebSSH&theme=default&bg_color=ffffff&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=1f2328" alt="WebSSH Repo Card" />
+    <img src="./assets/pin-webssh.svg" alt="WebSSH Repo Card" />
   </a>
   <a href="https://github.com/morgn404/Tailscale">
-    <img src="https://gh-readme-stats.vercel.app/api/pin/?username=morgn404&repo=Tailscale&theme=default&bg_color=ffffff&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=1f2328" alt="Tailscale Repo Card" />
+    <img src="./assets/pin-tailscale.svg" alt="Tailscale Repo Card" />
   </a>
 </div>
 
@@ -57,18 +57,18 @@
 ### `// Real-Time GitHub Analytics`
 
 <div align="center">
-  <img height="175" src="https://gh-readme-stats.vercel.app/api?username=morgn404&show_icons=true&theme=default&bg_color=ffffff&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=1f2328&include_all_commits=true" alt="morgn404 GitHub stats" />
-  <img height="175" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=morgn404&layout=compact&theme=default&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328" alt="Top Languages" />
+  <img height="175" src="./assets/stats.svg" alt="morgn404 GitHub stats" />
+  <img height="175" src="./assets/langs.svg" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=morgn404&theme=default&background=ffffff&border=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=656d76" alt="GitHub Streak" />
+  <img src="./assets/streak.svg" alt="GitHub Streak" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph-eight-beta.vercel.app/graph?username=morgn404&bg_color=ffffff&color=1f2328&line=0969da&point=0969da&area=true&area_color=0969da&border_color=d0d7de&custom_title=Real-Time%20Contribution%20Graph" alt="Contribution Graph" width="98%" />
+  <img src="./assets/activity.svg" alt="Contribution Graph" width="98%" />
 </div>

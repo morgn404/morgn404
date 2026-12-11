@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="128" viewBox="0 0 400 128" fill="none">
+  <rect x="0.5" y="0.5" width="399" height="127" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <g transform="translate(18, 20)">
+    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="#656d76"/>
+    <text x="24" y="13" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Tailscale</text>
+    <rect x="312" y="-1" width="52" height="20" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="338" y="13" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Public</text>
+  </g>
+  <text x="18" y="56" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5">
+    <tspan x="18" dy="0">Building in public — description coming soon.</tspan>
+    
+  </text>
+  <g transform="translate(18, 102)">
+    <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
+    <text x="16" y="0" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12">Go</text>
+    <text x="122" y="0" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12">★ 0</text>
+    <text x="176" y="0" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12">⑂ 0</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="190" viewBox="0 0 350 190" fill="none">
+  <rect x="0.5" y="0.5" width="349" height="189" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="22" y="34" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Most Used Languages</text>
+  <clipPath id="barClip"><rect x="22" y="60" width="306" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#barClip)">
+    <rect x="22" y="60" width="306" height="10" fill="#eaeef2"/>
+    <rect x="22.0" y="60" width="116.2" height="10" fill="#e34c26"/>
+    <rect x="138.2" y="60" width="104.8" height="10" fill="#f1e05a"/>
+    <rect x="243.1" y="60" width="70.2" height="10" fill="#663399"/>
+    <rect x="313.2" y="60" width="5.9" height="10" fill="#3572A5"/>
+    <rect x="319.1" y="60" width="4.6" height="10" fill="#00ADD8"/>
+    <rect x="323.8" y="60" width="4.2" height="10" fill="#3178c6"/>
+  </g>
+  <circle cx="27" cy="92" r="5" fill="#e34c26"/>
+  <text x="38" y="96" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">HTML <tspan fill="#656d76">38.0%</tspan></text>
+  <circle cx="187" cy="92" r="5" fill="#f1e05a"/>
+  <text x="198" y="96" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">JavaScript <tspan fill="#656d76">34.3%</tspan></text>
+  <circle cx="27" cy="120" r="5" fill="#663399"/>
+  <text x="38" y="124" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">CSS <tspan fill="#656d76">22.9%</tspan></text>
+  <circle cx="187" cy="120" r="5" fill="#3572A5"/>
+  <text x="198" y="124" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python <tspan fill="#656d76">1.9%</tspan></text>
+  <circle cx="27" cy="148" r="5" fill="#00ADD8"/>
+  <text x="38" y="152" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Go <tspan fill="#656d76">1.5%</tspan></text>
+  <circle cx="187" cy="148" r="5" fill="#3178c6"/>
+  <text x="198" y="152" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">TypeScript <tspan fill="#656d76">1.4%</tspan></text>
+</svg>
