@@ -16,7 +16,7 @@
     <rect x="0" y="1.5" width="154" height="134" rx="8" fill="#dfe5ec"/>
     <rect x="0" y="0" width="154" height="134" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
     
-    <text x="77" y="56" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">20</text>
+    <text x="77" y="56" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">21</text>
     <text x="77" y="84" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Total Contributions</text>
     <text x="77" y="106" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Dec 7 - Present</text>
   
