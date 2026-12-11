@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="morgn404 banner" width="100%" />
+  <img src="./assets/banner.gif" alt="morgn404 ascii aquarium banner" width="100%" />
 
   <br />
 
