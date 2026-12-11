@@ -1,32 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="264" viewBox="0 0 820 264" fill="none">
+  <defs>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="50%" stop-color="#54aeff"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="0.5" y="0.5" width="819" height="263" rx="12"/></clipPath>
+  </defs>
+  <rect x="0.5" y="2.5" width="819" height="261" rx="12" fill="#e6ebf1"/>
+  <rect x="0.5" y="0.5" width="819" height="261" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="820" height="4" fill="url(#accentBar)"/>
+    
   <defs>
     <linearGradient id="actGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0969da" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#0969da" stop-opacity="0.01"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="819" height="259" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="24" y="34" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">30-Day Contribution Activity</text>
-  <text x="796" y="34" text-anchor="end" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="12">Auto-updated via GitHub Actions</text>
+  <text x="24" y="34" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">30-Day <tspan fill="#0969da">Contribution Activity</tspan></text>
+  <g transform="translate(580, 14)">
+    <rect x="0" y="1.5" width="102" height="24" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="102" height="24" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="51" y="16" text-anchor="middle" fill="#1f2328" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="700">PEAK: 7/day</text>
+  </g>
+  <g transform="translate(690, 14)">
+    <rect x="0" y="1.5" width="106" height="24" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="106" height="24" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="53" y="16" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="700">HOURLY SYNC</text>
+  </g>
 
-  <line x1="52" y1="218.0" x2="794" y2="218.0" stroke="#eaeef2" stroke-dasharray="3 3"/>
-  <text x="42" y="222.0" text-anchor="end" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="11">0</text>
-  <line x1="52" y1="125.4" x2="794" y2="125.4" stroke="#eaeef2" stroke-dasharray="3 3"/>
-  <text x="42" y="129.4" text-anchor="end" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="11">4</text>
-  <line x1="52" y1="56.0" x2="794" y2="56.0" stroke="#eaeef2" stroke-dasharray="3 3"/>
-  <text x="42" y="60.0" text-anchor="end" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="11">7</text>
+  <line x1="52" y1="222.0" x2="794" y2="222.0" stroke="#eaeef2" stroke-dasharray="3 3"/>
+  <text x="42" y="226.0" text-anchor="end" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="11">0</text>
+  <line x1="52" y1="129.4" x2="794" y2="129.4" stroke="#eaeef2" stroke-dasharray="3 3"/>
+  <text x="42" y="133.4" text-anchor="end" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="11">4</text>
+  <line x1="52" y1="60.0" x2="794" y2="60.0" stroke="#eaeef2" stroke-dasharray="3 3"/>
+  <text x="42" y="64.0" text-anchor="end" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="11">7</text>
 
-  <path d="M 52.0,218.0 L 77.6,218.0 L 103.2,218.0 L 128.8,218.0 L 154.3,218.0 L 179.9,218.0 L 205.5,218.0 L 231.1,218.0 L 256.7,218.0 L 282.3,218.0 L 307.9,218.0 L 333.4,218.0 L 359.0,218.0 L 384.6,218.0 L 410.2,218.0 L 435.8,218.0 L 461.4,218.0 L 487.0,218.0 L 512.6,218.0 L 538.1,218.0 L 563.7,218.0 L 589.3,218.0 L 614.9,218.0 L 640.5,218.0 L 666.1,218.0 L 691.7,56.0 L 717.2,148.6 L 742.8,218.0 L 768.4,125.4 L 794.0,79.1 L 794.0,218 L 52.0,218 Z" fill="url(#actGrad)"/>
-  <path d="M 52.0,218.0 L 77.6,218.0 L 103.2,218.0 L 128.8,218.0 L 154.3,218.0 L 179.9,218.0 L 205.5,218.0 L 231.1,218.0 L 256.7,218.0 L 282.3,218.0 L 307.9,218.0 L 333.4,218.0 L 359.0,218.0 L 384.6,218.0 L 410.2,218.0 L 435.8,218.0 L 461.4,218.0 L 487.0,218.0 L 512.6,218.0 L 538.1,218.0 L 563.7,218.0 L 589.3,218.0 L 614.9,218.0 L 640.5,218.0 L 666.1,218.0 L 691.7,56.0 L 717.2,148.6 L 742.8,218.0 L 768.4,125.4 L 794.0,79.1" stroke="#0969da" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 52.0,222.0 L 77.6,222.0 L 103.2,222.0 L 128.8,222.0 L 154.3,222.0 L 179.9,222.0 L 205.5,222.0 L 231.1,222.0 L 256.7,222.0 L 282.3,222.0 L 307.9,222.0 L 333.4,222.0 L 359.0,222.0 L 384.6,222.0 L 410.2,222.0 L 435.8,222.0 L 461.4,222.0 L 487.0,222.0 L 512.6,222.0 L 538.1,222.0 L 563.7,222.0 L 589.3,222.0 L 614.9,222.0 L 640.5,222.0 L 666.1,222.0 L 691.7,60.0 L 717.2,152.6 L 742.8,222.0 L 768.4,129.4 L 794.0,83.1 L 794.0,222 L 52.0,222 Z" fill="url(#actGrad)"/>
+  <path d="M 52.0,222.0 L 77.6,222.0 L 103.2,222.0 L 128.8,222.0 L 154.3,222.0 L 179.9,222.0 L 205.5,222.0 L 231.1,222.0 L 256.7,222.0 L 282.3,222.0 L 307.9,222.0 L 333.4,222.0 L 359.0,222.0 L 384.6,222.0 L 410.2,222.0 L 435.8,222.0 L 461.4,222.0 L 487.0,222.0 L 512.6,222.0 L 538.1,222.0 L 563.7,222.0 L 589.3,222.0 L 614.9,222.0 L 640.5,222.0 L 666.1,222.0 L 691.7,60.0 L 717.2,152.6 L 742.8,222.0 L 768.4,129.4 L 794.0,83.1" stroke="#0969da" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 
-  <circle cx="691.7" cy="56.0" r="3.8" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-  <circle cx="717.2" cy="148.6" r="3.8" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-  <circle cx="768.4" cy="125.4" r="3.8" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-  <circle cx="794.0" cy="79.1" r="3.8" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <circle cx="691.7" cy="60.0" r="4" fill="#ffffff" stroke="#0969da" stroke-width="2.2"/>
+  <circle cx="717.2" cy="152.6" r="4" fill="#ffffff" stroke="#0969da" stroke-width="2.2"/>
+  <circle cx="768.4" cy="129.4" r="4" fill="#ffffff" stroke="#0969da" stroke-width="2.2"/>
+  <circle cx="794.0" cy="83.1" r="4" fill="#ffffff" stroke="#0969da" stroke-width="2.2"/>
 
-  <text x="52.0" y="246" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Nov 12</text>
-  <text x="231.1" y="246" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Nov 19</text>
-  <text x="410.2" y="246" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Nov 26</text>
-  <text x="589.3" y="246" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Dec 3</text>
-  <text x="794.0" y="246" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Dec 11</text>
+  <text x="52.0" y="248" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Nov 12</text>
+  <text x="231.1" y="248" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Nov 19</text>
+  <text x="410.2" y="248" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Nov 26</text>
+  <text x="589.3" y="248" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Dec 3</text>
+  <text x="794.0" y="248" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Dec 11</text>
+  </g>
 </svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205.60000000000002" height="32" viewBox="0 0 205.60000000000002 32" fill="none">
+  <rect x="0.5" y="2" width="204.60000000000002" height="29" rx="8" fill="#dfe5ec"/>
+  <rect x="0.5" y="0.5" width="204.60000000000002" height="29" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="13" cy="15" r="4" fill="#1a7f37"/>
+  <text x="22" y="19" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">PORTFOLIO</text>
+  <rect x="90.8" y="4" width="110.80000000000001" height="22" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="145.2" y="18.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">k4ran909.dev</text>
+</svg>

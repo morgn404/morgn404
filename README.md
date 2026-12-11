@@ -8,16 +8,16 @@
   </a>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=morgn404&label=PROFILE+VIEWS&color=0969da&style=for-the-badge" alt="Profile Views" />
-    <a href="https://github.com/morgn404?tab=followers">
-      <img src="https://img.shields.io/github/followers/morgn404?label=FOLLOWERS&style=for-the-badge&color=1f2328&labelColor=f6f8fa&logo=github&logoColor=1f2328" alt="GitHub Followers" />
+    <a href="https://k4ran909.dev">
+      <img src="./assets/btn-portfolio.svg" alt="Portfolio" />
     </a>
     <a href="mailto:karan@fluxnat.dev">
-      <img src="https://img.shields.io/badge/EMAIL-karan%40fluxnat.dev-0969da?style=for-the-badge&logo=gmail&logoColor=1f2328&labelColor=f6f8fa" alt="Email" />
+      <img src="./assets/btn-email.svg" alt="Email" />
     </a>
-    <a href="https://k4ran909.dev">
-      <img src="https://img.shields.io/badge/PORTFOLIO-k4ran909.dev-1a7f37?style=for-the-badge&logo=googlechrome&logoColor=1f2328&labelColor=f6f8fa" alt="Portfolio" />
+    <a href="https://github.com/morgn404?tab=repositories">
+      <img src="./assets/btn-repos.svg" alt="Repositories" />
     </a>
+    <img src="https://komarev.com/ghpvc/?username=morgn404&label=VIEWS&color=0969da&style=flat-square" alt="Profile Views" />
   </p>
 </div>
 

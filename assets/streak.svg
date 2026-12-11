@@ -1,18 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="165" viewBox="0 0 520 165" fill="none">
-  <rect x="0.5" y="0.5" width="519" height="164" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-  <line x1="173" y1="28" x2="173" y2="137" stroke="#eaeef2"/>
-  <line x1="347" y1="28" x2="347" y2="137" stroke="#eaeef2"/>
-
-  <text x="86" y="76" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">20</text>
-  <text x="86" y="106" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Total Contributions</text>
-  <text x="86" y="128" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5">Dec 7 - Present</text>
-
-  <circle cx="260" cy="64" r="34" stroke="#0969da" stroke-width="4.5" fill="#ffffff"/>
-  <text x="260" y="73" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">2</text>
-  <text x="260" y="118" text-anchor="middle" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Current Streak</text>
-  <text x="260" y="138" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5">Dec 10 - Dec 11</text>
-
-  <text x="434" y="76" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">2</text>
-  <text x="434" y="106" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Longest Streak</text>
-  <text x="434" y="128" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5">Dec 10 - Dec 11</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="174" viewBox="0 0 520 174" fill="none">
+  <defs>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="50%" stop-color="#54aeff"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="0.5" y="0.5" width="519" height="173" rx="12"/></clipPath>
+  </defs>
+  <rect x="0.5" y="2.5" width="519" height="171" rx="12" fill="#e6ebf1"/>
+  <rect x="0.5" y="0.5" width="519" height="171" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="520" height="4" fill="url(#accentBar)"/>
+    
+  <g transform="translate(16, 18)">
+    <rect x="0" y="1.5" width="154" height="134" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="134" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    
+    <text x="77" y="56" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">20</text>
+    <text x="77" y="84" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Total Contributions</text>
+    <text x="77" y="106" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Dec 7 - Present</text>
+  
+  </g>
+  <g transform="translate(183, 18)">
+    <rect x="0" y="1.5" width="154" height="134" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="134" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    
+    <circle cx="77" cy="48" r="30" stroke="#0969da" stroke-width="4.5" fill="#ffffff"/>
+    <text x="77" y="56" text-anchor="middle" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">2</text>
+    <text x="77" y="98" text-anchor="middle" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Current Streak</text>
+    <text x="77" y="118" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Dec 10 - Dec 11</text>
+  
+  </g>
+  <g transform="translate(350, 18)">
+    <rect x="0" y="1.5" width="154" height="134" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="134" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    
+    <text x="77" y="56" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">2</text>
+    <text x="77" y="84" text-anchor="middle" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Longest Streak</text>
+    <text x="77" y="106" text-anchor="middle" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11">Dec 10 - Dec 11</text>
+  
+  </g>
+  </g>
 </svg>

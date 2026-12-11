@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139.8" height="32" viewBox="0 0 139.8 32" fill="none">
+  <rect x="0.5" y="2" width="138.8" height="29" rx="8" fill="#dfe5ec"/>
+  <rect x="0.5" y="0.5" width="138.8" height="29" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="13" cy="15" r="4" fill="#8250df"/>
+  <text x="22" y="19" fill="#656d76" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">REPOS</text>
+  <rect x="62" y="4" width="73.80000000000001" height="22" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="97.9" y="18.5" text-anchor="middle" fill="#0969da" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700">8 total</text>
+</svg>

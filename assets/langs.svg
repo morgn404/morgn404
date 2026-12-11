@@ -1,26 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="350" height="190" viewBox="0 0 350 190" fill="none">
-  <rect x="0.5" y="0.5" width="349" height="189" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="22" y="34" fill="#0969da" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Most Used Languages</text>
-  <clipPath id="barClip"><rect x="22" y="60" width="306" height="10" rx="5"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="214" viewBox="0 0 356 214" fill="none">
+  <defs>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="50%" stop-color="#54aeff"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="0.5" y="0.5" width="355" height="213" rx="12"/></clipPath>
+  </defs>
+  <rect x="0.5" y="2.5" width="355" height="211" rx="12" fill="#e6ebf1"/>
+  <rect x="0.5" y="0.5" width="355" height="211" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="356" height="4" fill="url(#accentBar)"/>
+    
+  <text x="20" y="34" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Most Used <tspan fill="#0969da">Languages</tspan></text>
+  <clipPath id="barClip"><rect x="20" y="54" width="316" height="12" rx="6"/></clipPath>
   <g clip-path="url(#barClip)">
-    <rect x="22" y="60" width="306" height="10" fill="#eaeef2"/>
-    <rect x="22.0" y="60" width="116.2" height="10" fill="#e34c26"/>
-    <rect x="138.2" y="60" width="104.8" height="10" fill="#f1e05a"/>
-    <rect x="243.1" y="60" width="70.2" height="10" fill="#663399"/>
-    <rect x="313.2" y="60" width="5.9" height="10" fill="#3572A5"/>
-    <rect x="319.1" y="60" width="4.6" height="10" fill="#00ADD8"/>
-    <rect x="323.8" y="60" width="4.2" height="10" fill="#3178c6"/>
+    <rect x="20" y="54" width="316" height="12" fill="#eaeef2"/>
+    <rect x="20.0" y="54" width="120.0" height="12" fill="#e34c26"/>
+    <rect x="140.0" y="54" width="108.3" height="12" fill="#f1e05a"/>
+    <rect x="248.3" y="54" width="72.5" height="12" fill="#663399"/>
+    <rect x="320.8" y="54" width="6.1" height="12" fill="#3572A5"/>
+    <rect x="326.9" y="54" width="4.8" height="12" fill="#00ADD8"/>
+    <rect x="331.6" y="54" width="4.4" height="12" fill="#3178c6"/>
   </g>
-  <circle cx="27" cy="92" r="5" fill="#e34c26"/>
-  <text x="38" y="96" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">HTML <tspan fill="#656d76">38.0%</tspan></text>
-  <circle cx="187" cy="92" r="5" fill="#f1e05a"/>
-  <text x="198" y="96" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">JavaScript <tspan fill="#656d76">34.3%</tspan></text>
-  <circle cx="27" cy="120" r="5" fill="#663399"/>
-  <text x="38" y="124" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">CSS <tspan fill="#656d76">22.9%</tspan></text>
-  <circle cx="187" cy="120" r="5" fill="#3572A5"/>
-  <text x="198" y="124" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python <tspan fill="#656d76">1.9%</tspan></text>
-  <circle cx="27" cy="148" r="5" fill="#00ADD8"/>
-  <text x="38" y="152" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Go <tspan fill="#656d76">1.5%</tspan></text>
-  <circle cx="187" cy="148" r="5" fill="#3178c6"/>
-  <text x="198" y="152" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">TypeScript <tspan fill="#656d76">1.4%</tspan></text>
+  <g transform="translate(20, 82)">
+    <rect x="0" y="1.5" width="154" height="32" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <circle cx="14" cy="16" r="5" fill="#e34c26"/>
+         <text x="25" y="20" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">HTML</text>
+         <rect x="104" y="6" width="42" height="20" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+         <text x="125" y="19.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">38.0%</text>
+  </g>
+  <g transform="translate(182, 82)">
+    <rect x="0" y="1.5" width="154" height="32" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <circle cx="14" cy="16" r="5" fill="#f1e05a"/>
+         <text x="25" y="20" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">JavaScript</text>
+         <rect x="104" y="6" width="42" height="20" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+         <text x="125" y="19.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">34.3%</text>
+  </g>
+  <g transform="translate(20, 122)">
+    <rect x="0" y="1.5" width="154" height="32" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <circle cx="14" cy="16" r="5" fill="#663399"/>
+         <text x="25" y="20" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">CSS</text>
+         <rect x="104" y="6" width="42" height="20" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+         <text x="125" y="19.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">22.9%</text>
+  </g>
+  <g transform="translate(182, 122)">
+    <rect x="0" y="1.5" width="154" height="32" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <circle cx="14" cy="16" r="5" fill="#3572A5"/>
+         <text x="25" y="20" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Python</text>
+         <rect x="104" y="6" width="42" height="20" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+         <text x="125" y="19.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">1.9%</text>
+  </g>
+  <g transform="translate(20, 162)">
+    <rect x="0" y="1.5" width="154" height="32" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <circle cx="14" cy="16" r="5" fill="#00ADD8"/>
+         <text x="25" y="20" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Go</text>
+         <rect x="104" y="6" width="42" height="20" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+         <text x="125" y="19.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">1.5%</text>
+  </g>
+  <g transform="translate(182, 162)">
+    <rect x="0" y="1.5" width="154" height="32" rx="8" fill="#dfe5ec"/>
+    <rect x="0" y="0" width="154" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <circle cx="14" cy="16" r="5" fill="#3178c6"/>
+         <text x="25" y="20" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">TypeScript</text>
+         <rect x="104" y="6" width="42" height="20" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+         <text x="125" y="19.5" text-anchor="middle" fill="#656d76" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">1.4%</text>
+  </g>
+  </g>
 </svg>
