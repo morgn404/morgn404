@@ -7,7 +7,7 @@
   <text x="424" y="74" text-anchor="end" fill="#1f2328" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">0</text>
   <circle cx="28" cy="94" r="4" fill="#0969da"/>
   <text x="42" y="98" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Total Commits (1y)</text>
-  <text x="424" y="98" text-anchor="end" fill="#1f2328" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">9</text>
+  <text x="424" y="98" text-anchor="end" fill="#1f2328" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">10</text>
   <circle cx="28" cy="118" r="4" fill="#1a7f37"/>
   <text x="42" y="122" fill="#1f2328" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Pull Requests</text>
   <text x="424" y="122" text-anchor="end" fill="#1f2328" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">1</text>
