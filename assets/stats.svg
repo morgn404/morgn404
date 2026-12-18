@@ -21,12 +21,12 @@
   <line x1="24" y1="156" x2="296" y2="156" stroke="#f3f4f6"/>
 
   <text x="24" y="174" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Repositories</text>
-  <text x="296" y="174" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">16</text>
+  <text x="296" y="174" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">22</text>
   
   <g transform="translate(384, 96)">
     <circle cx="0" cy="0" r="32" stroke="#f1f5f9" stroke-width="4.5" fill="none"/>
-    <circle cx="0" cy="0" r="32" stroke="#0969da" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="201.1" stroke-dashoffset="64.3" transform="rotate(-90)"/>
-    <text x="0" y="7" text-anchor="middle" fill="#111827" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">A</text>
+    <circle cx="0" cy="0" r="32" stroke="#0969da" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="201.1" stroke-dashoffset="44.2" transform="rotate(-90)"/>
+    <text x="0" y="7" text-anchor="middle" fill="#111827" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">A+</text>
     <text x="0" y="54" text-anchor="middle" fill="#9ca3af" font-family="Consolas, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1">RANK</text>
   </g>
 </svg>
