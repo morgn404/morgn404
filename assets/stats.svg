@@ -5,7 +5,7 @@
   <line x1="318" y1="26" x2="318" y2="180" stroke="#f1f3f5"/>
   
   <text x="24" y="66" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Stars</text>
-  <text x="296" y="66" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">0</text>
+  <text x="296" y="66" text-anchor="end" fill="#111827" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">4</text>
   <line x1="24" y1="75" x2="296" y2="75" stroke="#f3f4f6"/>
 
   <text x="24" y="93" fill="#4b5563" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Commits</text>
